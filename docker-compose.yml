@@ -1,0 +1,8 @@
+
+services:
+  node-app:
+    image: YOUR_ECR_REPOSITORY_URI:latest
+    container_name: node-app
+    ports:
+      - "3000:3000"
+    restart: always
